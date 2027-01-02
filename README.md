@@ -11,7 +11,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 | [Network & Connectivity](faq/02-network-connectivity.md) | 33 |
 | [Settings](faq/03-settings.md) | 31 |
 | [FuriOS / FuriPhone](faq/04-furios-furiphone.md) | 25 |
-| [Storage & Recovery](faq/05-storage-recovery.md) | 15 |
+| [Storage & Recovery](faq/05-storage-recovery.md) | 16 |
 | [Android Apps](faq/06-android-apps.md) | 14 |
 | [Hardware Features](faq/07-hardware-features.md) | 9 |
 | [Support](faq/08-support.md) | 7 |
